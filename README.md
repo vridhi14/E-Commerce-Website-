@@ -73,16 +73,6 @@ No installation required.
 
 ---
 
-## 📸 Screenshots
-
-> Add screenshots of:
-
-- 🏠 Home Page
-- 🛍️ Products Page
-- 🛒 Shopping Cart
-- 📱 Mobile View
-
----
 
 ## 🎯 What I Learned
 
